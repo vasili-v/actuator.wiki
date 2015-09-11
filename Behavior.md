@@ -9,4 +9,4 @@ On main call:
 2. Before it has been initialized (before call to `__init__`) whole set of instances for definitions are created and bound to the application instance
 
 # Definition Binding
-Right after application class has been defined for each its definition \_UnboundDefinition captures class of definition itself and all its initialization arguments. It tries to extract value of "name" argument by position or keyword. If argument does not have value (but `__init__` method have the argument) or its value is `auto` library marks the definition as requires automatic name.
+Right before application class has been defined for each its definition \_UnboundDefinition captures class of definition itself and all its initialization arguments. It tries to extract value of "name" argument by position or keyword. If argument does not have value (but `__init__` method have the argument) or its value is `auto` library marks the definition as requires automatic name.
