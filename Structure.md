@@ -1,7 +1,7 @@
 Library provides following classes:
 
 1. Application;
-1. Set of classes inherited from Definition: Flag (definitions).
+1. Set of classes inherited from Definition (definitions): Flag.
 
 ## Application
 Application class defines global script behavior. User can define own class inherited form Application to customize the behavior and/or define script options.
