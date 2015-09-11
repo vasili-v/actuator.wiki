@@ -14,3 +14,6 @@ Creation of definition instance is postponed from the point where it appears in 
 \_UnboundDefinition captures class of definition itself and all its initialization arguments right before its parent class defined (actually at the point where definition appears in the source code). It tries to extract value of "name" argument by position or keyword. If argument does not have value (but `__init__` method have the argument) or its value is `auto` library marks the definition as requires automatic name.
 
 When parent's instance is created \_UnboundDefinition creates wrapped definition and binds it to the parent.
+
+# Another option for binding
+Creation of definition instance should happen right in the point it is placed (before parent class creation). Binding happens later - after parent class is created and definition instance should be bound not to parent instance but to parent class. On binding definition should get `name` attribute. It should be of string (or unicode) type and be not empty. Its value should be a name of option in command line.
