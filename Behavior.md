@@ -5,5 +5,5 @@ When user defines its own application class following happens:
 
 On main call:
 
-1. Instance of registered application class is created (call to class method __new__ happens)
-2. Before it has been initialized (before call to __init__) whole set of instances for definitions are created and bound to the application instance
+1. Instance of registered application class is created (call to class method `__new__` happens)
+2. Before it has been initialized (before call to `__init__`) whole set of instances for definitions are created and bound to the application instance
